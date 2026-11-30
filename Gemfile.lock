@@ -1,7 +1,7 @@
 PATH
   remote: .
   specs:
-    ombu_labs-hubspot (0.2.0)
+    ombu_labs-hubspot (0.2.1)
       hubspot-api-client (>= 14.0, < 17.0)
       rails (>= 6.0)
       sidekiq (>= 5.0)
@@ -211,6 +211,14 @@ GEM
       logger
       rack (>= 2.2.4, < 3.3)
       redis-client (>= 0.23.0, < 1)
+    sprockets (4.4.1)
+      concurrent-ruby (~> 1.1)
+      logger
+      rack (>= 2.2.4, < 4)
+    sprockets-rails (3.5.2)
+      actionpack (>= 6.1)
+      activesupport (>= 6.1)
+      sprockets (>= 3.0.0)
     sqlite3 (1.5.4)
       mini_portile2 (~> 2.8.0)
     sqlite3 (1.5.4-arm64-darwin)
@@ -235,6 +243,7 @@ PLATFORMS
 DEPENDENCIES
   byebug
   ombu_labs-hubspot!
+  sprockets-rails
   sqlite3
 
 BUNDLED WITH

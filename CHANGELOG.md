@@ -1,3 +1,10 @@
+v0.2.1 / 2026-11-30 ([commits](https://github.com/fastruby/ombu_labs-hubspot/compare/v0.2.0...v0.2.1))
+
+- Run the test suite in GitHub Actions on every PR, against Ruby 2.7 to 4.0 and Rails 7.0 to 8.1
+- Test the lower bound of the HubSpot API Client range (14.x) in CI
+- Fix the test suite on the committed Gemfile.lock by adding sprockets-rails for the dummy app
+- Ignore built .gem files
+
 v0.2.0 / 2026-01-27 ([commits](https://github.com/fastruby/ombu_labs-hubspot/compare/v0.1.1...v0.2.0))
 
 - Adjust HubSpot API Client gem dependency to >= 14.0 < 17

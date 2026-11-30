@@ -8,5 +8,8 @@ group :development do
   gem 'sqlite3'
 end
 
+# The test/dummy app configures `config.assets`; Rails 7.1+ no longer bundles Sprockets.
+gem 'sprockets-rails', group: [:development, :test]
+
 # To use a debugger
 gem 'byebug', group: [:development, :test]
