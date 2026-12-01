@@ -42,16 +42,25 @@ class HubspotService
 
     def create_contact
       contacts_api = Hubspot.client.crm.contacts.basic_api
-      result = contacts_api.create(simple_public_object_input: { properties: contact_properties })
+      result = contacts_api.create(create_input_key => { properties: contact_properties })
       Rails.logger.info "[HubspotService] Contact created"
       result
     end
 
     def create_deal
       deals_api = Hubspot.client.crm.deals.basic_api
-      result = deals_api.create(simple_public_object_input: { properties: deal_properties })
+      result = deals_api.create(create_input_key => { properties: deal_properties })
       Rails.logger.info "[HubspotService] Deal created"
       result
+    end
+
+    # hubspot-api-client 17.0 renamed the basic_api#create param
+    def create_input_key
+      if Gem::Version.new(Hubspot::VERSION) >= Gem::Version.new("17.0")
+        :simple_public_object_input_for_create
+      else
+        :simple_public_object_input
+      end
     end
 
     def contact_properties
@@ -163,7 +172,7 @@ class HubspotService
       company_name = company_domain.split(".").first
       company_api = Hubspot.client.crm.companies.basic_api
       result = company_api.create(
-        simple_public_object_input: {
+        create_input_key => {
           properties: {
             domain: company_domain,
             name: company_name.capitalize
