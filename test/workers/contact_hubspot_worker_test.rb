@@ -1,4 +1,5 @@
 require 'minitest/autorun'
+require 'minitest/mock'
 
 class Contact
   attr_accessor :email, :hubspot_notified_at, :id

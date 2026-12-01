@@ -4,7 +4,7 @@ gemspec path: ".."
 
 gem "rails", "~> 7.0.0"
 # Lower bound of the gemspec range, so CI covers the oldest supported client
-gem "hubspot-api-client", "~> 14.0"
+gem "hubspot-api-client", "~> 16.3.0"
 gem "sqlite3", "~> 1.4"
 gem "sprockets-rails"
 gem "minitest", "< 6"
