@@ -1,3 +1,10 @@
+main (unreleased)
+
+- Update the development Gemfile.lock to Rails 8.1.4.1 and patched dependencies to clear all bundler-audit advisories
+- Pin minitest < 6 in the Gemfile, since minitest 6 moved Minitest::Mock to its own gem
+- Run Ruby 2.7 and 3.0 in CI against the Rails 7.0 and 7.1 gemfiles, since the lockfile now needs Ruby 3.2+
+- Bump .ruby-version to 4.0.10
+
 v0.2.1 / 2026-11-30 ([commits](https://github.com/fastruby/ombu_labs-hubspot/compare/v0.2.0...v0.2.1))
 
 - Run the test suite in GitHub Actions on every PR, against Ruby 2.7 to 4.0 and Rails 7.0 to 8.1
