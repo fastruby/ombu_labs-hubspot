@@ -1,7 +1,7 @@
 main (unreleased)
 
 - Update the development Gemfile.lock to Rails 8.1.4.1 and patched dependencies to clear all bundler-audit advisories
-- Pin minitest < 6 in the Gemfile, since minitest 6 moved Minitest::Mock to its own gem
+- Run the test suite on minitest >= 6.1 (Gemfile, Rails 8.0 and 8.1 gemfiles), adding minitest-mock since minitest 6 moved Minitest::Mock and #stub to that gem. Rails 7.x gemfiles stay on minitest 5
 - Run Ruby 2.7 and 3.0 in CI against the Rails 7.0 and 7.1 gemfiles, since the lockfile now needs Ruby 3.2+
 - Bump .ruby-version to 4.0.10
 - Support HubSpot API Client 17.x to 20.x, which renamed the `basic_api#create` param to `simple_public_object_input_for_create`
